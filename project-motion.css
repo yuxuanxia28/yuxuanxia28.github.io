@@ -1,0 +1,74 @@
+@view-transition { navigation: auto; }
+
+@media (prefers-reduced-motion:no-preference) {
+  .home-grid #work .project-cover {
+    transition: scale 190ms cubic-bezier(.22,.75,.24,1);
+  }
+  @media (hover:hover) {
+    .home-grid #work .project-link:hover .project-cover { scale:1.008 }
+  }
+  .home-grid #work .project-link:active .project-cover { scale:.994; transition-duration:80ms }
+  .home-grid #work .project .folder-skills {
+    translate:0 2px;
+    transition:opacity 160ms ease,translate 180ms ease-out;
+  }
+  .home-grid #work .project:is(:hover,:focus-within) .folder-skills { translate:0 0 }
+}
+
+@keyframes project-out { to { opacity:0 } }
+@keyframes project-in { from { opacity:0 } }
+@keyframes project-arrive { from { opacity:0; translate:0 5px } }
+::view-transition-group(root) { animation-duration:300ms }
+::view-transition-old(root) { animation:project-out 145ms ease-out both; mix-blend-mode:normal }
+::view-transition-new(root) { animation:project-in 205ms 80ms ease-out both; mix-blend-mode:normal }
+@media (prefers-reduced-motion:no-preference) {
+  html.enter-case::view-transition-new(root) { animation-name:project-arrive }
+  ::view-transition-group(family-cover) {
+    animation-duration:390ms;
+    animation-timing-function:cubic-bezier(.32,.72,0,1);
+    overflow:hidden;
+    background:#f6f6f6;
+  }
+  ::view-transition-old(family-cover),::view-transition-new(family-cover) {
+    width:100%;height:100%;object-fit:cover;mix-blend-mode:normal;
+  }
+  ::view-transition-old(family-cover) { animation:none }
+  ::view-transition-new(family-cover) { animation:project-in 150ms 70ms both }
+}
+@media (prefers-reduced-motion:reduce) {
+  ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) {
+    animation-duration:120ms;animation-delay:0ms;
+  }
+}
+
+/* Carter pilot: the profile and header stay on the homepage grid. */
+.carter-split .reader-bar {
+  background:rgba(255,255,255,.68);
+  -webkit-backdrop-filter:blur(20px) saturate(145%);
+  backdrop-filter:blur(20px) saturate(145%);
+}
+@media(min-width:801px) {
+  .carter-split .reader-bar button:not(:hover){background:transparent}
+  /* Keep the profile on one set of metrics across the list and detail pages. */
+  .editorial-home .identity .intro-skills{
+    gap:clamp(8px,calc(4.25vw - 35px),18px);margin:0 0 24px;
+  }
+  .editorial-home .identity{line-height:normal}
+  .profile-motion .identity{view-transition-name:profile-pane}
+  .profile-motion :is(.home-bar,.reader-bar){view-transition-name:project-bar}
+  .profile-motion::view-transition-group(profile-pane),
+  .profile-motion::view-transition-group(project-bar){z-index:2;animation-duration:180ms}
+  .profile-motion::view-transition-group(project-bar){z-index:3;overflow:visible}
+  .profile-motion::view-transition-old(profile-pane){animation:none;opacity:0}
+  .profile-motion::view-transition-new(profile-pane){animation:none;mix-blend-mode:normal}
+  .profile-motion :is(.identity,.home-bar,.reader-bar,#case.work){transition:none!important}
+}
+
+/* 45 original frames at 30 fps, rendered at half the sprite resolution. */
+.identity .cat-video {
+  background: url("assets/portfolio/profile-walk.png") no-repeat 0 0 / 5040px 74px;
+}
+@keyframes profile-walk { to { background-position-x:-5040px } }
+@media (prefers-reduced-motion:no-preference) {
+  .identity .cat-video { animation:profile-walk 1500ms steps(45,end) infinite }
+}

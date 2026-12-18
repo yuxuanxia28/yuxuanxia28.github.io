@@ -1,0 +1,33 @@
+/* Opt-in motion preview. Reuse every existing visual token. */
+.scroll-refined .work > .project {
+  position: relative;
+  top: auto !important;
+  margin-top: 0 !important;
+  margin-bottom: 52px !important;
+  transform-origin: 50% 0;
+}
+.scroll-refined .work > .project .project-footer { padding-bottom: 0; }
+.scroll-refined .work > .project:last-of-type { margin-bottom: 0 !important; }
+.scroll-refined .work.scroll-stack-ready { padding-bottom: clamp(120px, 22svh, 240px); }
+.scroll-refined .work.scroll-stack-ready > .project {
+  position: sticky;
+  top: var(--stack-top) !important;
+}
+@media (max-height: 559px), (prefers-reduced-motion: reduce) {
+  .scroll-refined .work > .project { position: relative; transform: none !important; filter: none !important; }
+  .scroll-refined .work { padding-bottom: 0; }
+}
+
+/* Stable compositor layers; shade without rerasterizing the entire folder. */
+.scroll-refined .work { overflow-anchor: none; isolation: isolate; }
+.scroll-refined .work.scroll-stack-ready > .project { will-change: transform; backface-visibility: hidden; }
+.scroll-refined .work.scroll-stack-measuring > .project { position: relative; top: auto !important; }
+.scroll-refined .work > .project::after {
+  content: ''; position: absolute; inset: 0; border: 0; border-radius: inherit;
+  background: #000; box-shadow: none; pointer-events: none; z-index: 5;
+  opacity: var(--stack-shade, 0);
+}
+@media (max-height: 559px), (prefers-reduced-motion: reduce) {
+  .scroll-refined .work > .project { will-change: auto; }
+  .scroll-refined .work > .project::after { opacity: 0; }
+}

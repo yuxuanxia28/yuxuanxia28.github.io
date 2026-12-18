@@ -1,0 +1,57 @@
+html:has(#image-viewer[open]){overflow:hidden}
+[data-enlarge]{cursor:zoom-in}
+[data-enlarge]:focus-visible{outline:2px solid #2060df;outline-offset:-3px}
+#image-viewer{
+ position:fixed;inset:0;box-sizing:border-box;width:fit-content;height:fit-content;max-width:none;max-height:82dvh;
+ margin:auto;padding:0;border:0;background:transparent;color:#383d3d;overflow:visible;
+ box-shadow:0 16px 64px #1520331c;font:400 14px/20px var(--font-body,Arial,sans-serif);
+}
+#image-viewer[open]{display:flex;flex-direction:column}
+#image-viewer::backdrop{background:rgb(25 32 42 / 30%);backdrop-filter:blur(5px)}
+#image-viewer .iv-caption{background:white;box-sizing:border-box;flex:none;max-height:24dvh;overflow:auto;padding:16px 22px;border-bottom:1px solid #dedfdf;line-height:1.5}
+#image-viewer .iv-caption strong{display:block;font:500 16px/1.35 var(--font-body,Arial,sans-serif);margin-bottom:5px}
+#image-viewer .iv-stage{display:flex;min-height:0;width:100%;flex:none;overflow:auto;overscroll-behavior:contain;touch-action:none;scrollbar-width:none;user-select:none;-webkit-user-select:none;background:transparent}
+#image-viewer .iv-art{flex:none;position:relative;overflow:hidden;margin:auto;background:white;cursor:zoom-in}
+#image-viewer .iv-art>:is(img,video){display:block;width:100%;height:100%;max-width:none;object-fit:contain}
+#image-viewer .iv-board{position:absolute;top:0;left:0;transform-origin:top left;pointer-events:none}
+#image-viewer .iv-board>*{margin:0!important;max-width:none!important}
+#image-viewer.zoomed .iv-art{cursor:grab}
+#image-viewer.zoomed .iv-art:active{cursor:grabbing}
+#image-viewer .iv-art>img{pointer-events:none}
+#image-viewer .iv-actions{position:absolute;bottom:calc(100% + 8px);right:0;display:flex;gap:3px}
+#image-viewer .iv-actions button{width:34px;height:34px;border:0;font:400 21px/1 Arial,sans-serif}
+#image-viewer .iv-actions button:disabled{opacity:.7}
+#image-viewer .iv-actions .iv-close{margin-left:5px;border-radius:0}
+@media(pointer:coarse){#image-viewer .iv-actions button{width:40px;height:40px}}
+#image-viewer .iv-tools{display:flex;align-items:center;position:absolute;inset:auto 10px 10px;pointer-events:none;z-index:5}
+#image-viewer button,.project .iv-open{
+ display:grid;place-items:center;box-sizing:border-box;flex:none;width:44px;height:44px;background:#fff;color:#171919;
+ padding:0;border:1px solid #dedfdf;border-radius:0;cursor:pointer;transition:background .16s,color .16s,opacity .16s
+}
+#image-viewer button[hidden],#image-viewer output[hidden]{display:none}
+#image-viewer button:is(:hover,:focus-visible),.project .iv-open:is(:hover,:focus-visible){background:#2060df;color:white}
+#image-viewer button:disabled{opacity:.35;cursor:default;background:white;color:#383d3d}
+#image-viewer button:focus-visible,.project .iv-open:focus-visible{outline:2px solid #2060df;outline-offset:2px}
+#image-viewer output{font:400 13px/20px 'DM Mono',monospace;min-width:64px;text-align:center}
+#image-viewer .iv-art>video{cursor:pointer}
+#image-viewer .iv-tools button,#image-viewer .iv-tools output{pointer-events:auto;border:none;height:32px;background:rgb(255 255 255 / 88%);backdrop-filter:blur(8px)}
+#image-viewer .iv-tools button{width:32px}
+#image-viewer .iv-tools button:not(:disabled):is(:hover,:focus-visible){color:#2060df;background:white}
+#image-viewer .iv-tools output{line-height:32px;min-width:48px;font-size:12px}
+#image-viewer .iv-tools svg{width:18px;height:18px}
+
+#image-viewer .iv-close svg{width:14px;height:14px}
+@media(max-width:800px){
+ #image-viewer .iv-caption{padding:12px 14px;font-size:13px}
+ #image-viewer .iv-caption strong{font-size:15px}
+ #image-viewer .iv-tools{inset:auto 7px 7px}
+}
+.project .iv-open{position:absolute;right:10px;top:10px;width:34px;height:34px;z-index:4;opacity:0;border:0}
+.project:is(:hover,:focus-within) .iv-open{opacity:1}
+@media(hover:none){.project .iv-open{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+ #image-viewer[open] .iv-art{animation:iv-in .2s ease-out}
+ @keyframes iv-in{from{opacity:0;scale:.988}}
+}
+#image-viewer .museum-cover{position:relative;overflow:hidden;aspect-ratio:1412/1007;background:#f9f9f9}
+#image-viewer .museum-cover img{position:absolute;height:auto;max-width:none;background:transparent}

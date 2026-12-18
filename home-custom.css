@@ -1,0 +1,26 @@
+@font-face {
+  font-family: "Exposure";
+  src: url("/assets/fonts/ExposureTrialVAR.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+body.home-exposure main :is(h1, h2, h3, p).framer-text,
+body.home-exposure main :is(h1, h2, h3, p).framer-text span {
+  font-family: "Exposure", Georgia, serif !important;
+  font-weight: 400 !important;
+}
+
+body.home-exposure [data-home-bio],
+body.home-exposure [data-home-bio] span {
+  font-family: "Exposure", Georgia, serif !important;
+  font-weight: 400 !important;
+  line-height: 1.35 !important;
+  letter-spacing: -0.02em !important;
+}
+
+/* Framer's word-animation wrappers must allow the new sentence to wrap. */
+body.home-exposure [data-home-bio] span {
+  display: inline !important;
+}

@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-CN"><head><base href="/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yuxuan Xia — Interactive name</title><meta name="description" content="Yuxuan Xia’s portfolio. Explore playful letterforms, unexpected materials, and interactive motion."><link rel="stylesheet" href="style.css?v=20260929"><style>
+body { grid-template-rows: 1fr auto; min-height:100svh; padding-top:24px; }
+.editorial-hero { min-height:0; }
+@media(max-width:600px) { body { padding-top:12px; } }
+.editorial-hero{padding:0}
+.editorial-bottom{display:flex;justify-content:center;border:0}
+.editorial-bottom .controls{justify-content:center;flex-wrap:wrap}
+#status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+html.embedded,html.embedded body{background:#fff!important;margin:0;padding:0;overflow:hidden;height:100%;min-height:0}
+.embedded body{display:grid;grid-template-rows:1fr;align-items:center}
+.embedded .editorial-bottom,.embedded .video-shade,.embedded body::before,.embedded body::after{display:none}
+@font-face{font-family:Nunito;src:url("assets/fonts/Nunito.ttf") format("truetype");font-weight:200 1000;font-display:swap}
+h1{font-family:Nunito,"Arial Rounded MT Bold",sans-serif;font-weight:800;letter-spacing:-.055em}
+
+.embedded .editorial-hero,.embedded h1,.embedded .words{width:100%;height:100%;min-height:0;margin:0;padding:0}
+.embedded .words,.embedded .hit-layer{display:block}
+.embedded .word{display:contents}
+.embedded .space{display:none}
+.embedded [data-slot]{position:absolute;left:var(--x);top:var(--y);translate:-50% -50%;rotate:var(--tilt);font-size:var(--size);width:1em;height:1em;display:grid;place-items:center;padding:0!important;letter-spacing:0}
+.embedded .hit{cursor:pointer}
+.embedded .sticker img{width:1em;height:1em;max-width:none;object-fit:contain}
+.embedded .letter:not(.active):not(.pending):is([data-slot="0"],[data-slot="4"],[data-slot="7"]) .char{color:transparent;background:var(--art) center/contain no-repeat;width:1em;height:1em}
+.embedded [data-slot="0"]{--x:19%;--y:17%;--size:23vw;--tilt:-10deg;--art:url("assets/retro-00-Y-a.webp")}
+.embedded [data-slot="1"]{--x:49%;--y:27%;--size:19vw;--tilt:9deg;}
+.embedded [data-slot="2"]{--x:80%;--y:14%;--size:20vw;--tilt:14deg;}
+.embedded [data-slot="3"]{--x:18%;--y:47%;--size:20vw;--tilt:-12deg;}
+.embedded [data-slot="4"]{--x:49%;--y:55%;--size:23vw;--tilt:-6deg;--art:url("assets/retro-04-a-b.webp")}
+.embedded [data-slot="5"]{--x:81%;--y:43%;--size:22vw;--tilt:11deg;}
+.embedded [data-slot="6"]{--x:24%;--y:76%;--size:22vw;--tilt:9deg;}
+.embedded [data-slot="7"]{--x:51%;--y:84%;--size:18vw;--tilt:-12deg;--art:url("assets/retro-07-i-a.webp")}
+.embedded [data-slot="8"]{--x:78%;--y:72%;--size:22vw;--tilt:10deg;}
+
+</style><script>if(new URLSearchParams(location.search).has("embed"))document.documentElement.classList.add("embedded")</script></head><body>
+<video id="background-video" muted loop playsinline aria-hidden="true"></video><div class="video-shade" aria-hidden="true"></div>
+
+<main class="editorial-hero"><h1 aria-label="Yuxuan Xia"><span id="words" class="words" aria-hidden="true"></span></h1></main>
+<footer class="editorial-bottom"><div class="controls"><button id="upload-video" type="button">自选背景</button><button id="remove-video" type="button" hidden>移除视频</button><input id="video-file" type="file" accept="video/*" hidden><button id="replay" disabled>↻ &nbsp; 重播</button><button id="pause" disabled aria-pressed="false">暂停自动</button></div></footer><p id="status" class="hint" role="status">正在准备字母图片…</p><script src="config.js"></script><script src="app.js?v=poster"></script></body></html>

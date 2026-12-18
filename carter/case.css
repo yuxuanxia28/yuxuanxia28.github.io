@@ -1,0 +1,582 @@
+*{margin:0;padding:0;box-sizing:border-box;border:0 solid}html{line-height:1.5}a{color:inherit;text-decoration:inherit}img,video,svg{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}ol,ul{list-style:none}
+[class~="-scale-y-100"]{scale:1 -1}
+[class~="-translate-x-1/2"]{translate:-50%}
+[class~="[word-break:break-word]"]{word-break:break-word}
+[class~="absolute"]{position:absolute}
+[class~="aspect-[2882/1650]"]{aspect-ratio:2882/1650}
+[class~="aspect-[3018/1642]"]{aspect-ratio:3018/1642}
+[class~="aspect-[3024/1642]"]{aspect-ratio:3024/1642}
+[class~="aspect-[3024/1658]"]{aspect-ratio:3024/1658}
+[class~="aspect-[658.4189453125/537.664306640625]"]{aspect-ratio:658.4189453125/537.664306640625}
+[class~="aspect-[748/429.39794921875]"]{aspect-ratio:748/429.39794921875}
+[class~="bg-[#2060df0f]"]{background-color:#2060df0f}
+[class~="bg-[#2060df]"]{background-color:#2060df}
+[class~="bg-[#dededb]"]{background-color:#dededb}
+[class~="bg-[#e8f2fa]"]{background-color:#e8f2fa}
+[class~="bg-[#f0f2f5]"]{background-color:#f0f2f5}
+[class~="bg-[#f1f1f1]"]{background-color:#f1f1f1}
+[class~="bg-[#f5f5f2]"]{background-color:#f5f5f2}
+[class~="bg-[#f9fafc]"]{background-color:#f9fafc}
+[class~="bg-[#ffe66d]"]{background-color:#ffe66d}
+[class~="bg-[red]"]{background-color:red}
+[class~="bg-white"]{background-color:white}
+[class~="block"]{display:block}
+[class~="border"]{border-width:1px}
+[class~="border-2"]{border-width:2px}
+[class~="border-[#2060df]"]{border-color:#2060df}
+[class~="border-[#bababa]"]{border-color:#bababa}
+[class~="border-[#c0c0bf]"]{border-color:#c0c0bf}
+[class~="border-[#ccd6e0]"]{border-color:#ccd6e0}
+[class~="border-[#dededb]"]{border-color:#dededb}
+[class~="border-[red]"]{border-color:red}
+[class~="border-dashed"]{border-style:dashed}
+[class~="border-r"]{border-right-width:1px}
+[class~="border-solid"]{border-style:solid}
+[class~="border-white"]{border-color:white}
+[class~="bottom-0"]{bottom:0}
+[class~="bottom-[7.52px]"]{bottom:7.52px}
+[class~="content-stretch"]{align-content:stretch}
+[class~="cursor-pointer"]{cursor:pointer}
+[class~="drop-shadow-[0px_0px_16.8px_#0000001c]"]{filter:drop-shadow(0px 0px 16.8px #0000001c)}
+[class~="duration-100"]{transition-duration:.1s}
+[class~="fixed"]{position:fixed}
+[class~="flex"]{display:flex}
+[class~="flex-[1_0_0]"]{flex:1 0 0}
+[class~="flex-col"]{flex-direction:column}
+[class~="flex-none"]{flex:none}
+[class~="font-['DM_Mono:Medium']"]{font-family:"DM Mono",monospace}
+[class~="font-['DM_Mono:Regular']"]{font-family:"DM Mono",monospace}
+[class~="font-['Hedvig_Letters_Serif']"]{font-family:'Hedvig Letters Serif',serif}
+[class~="font-['SF_Pro:Regular']"]{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+[class~="font-['SF_Pro:Semibold']"]{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+[class~="font-[590]"]{font-weight:590}
+[class~="font-normal"]{font-weight:400}
+[class~="gap-[10px]"]{gap:10px}
+[class~="gap-[12px]"]{gap:12px}
+[class~="gap-[14px]"]{gap:14px}
+[class~="gap-[16px]"]{gap:16px}
+[class~="gap-[18px]"]{gap:18px}
+[class~="gap-[19.152px]"]{gap:19.152px}
+[class~="gap-[20px]"]{gap:20px}
+[class~="gap-[22px]"]{gap:22px}
+[class~="gap-[24px]"]{gap:24px}
+[class~="gap-[28px]"]{gap:28px}
+[class~="gap-[2px]"]{gap:2px}
+[class~="gap-[30px]"]{gap:30px}
+[class~="gap-[32px]"]{gap:32px}
+[class~="gap-[36px]"]{gap:36px}
+[class~="gap-[38px]"]{gap:38px}
+[class~="gap-[40px]"]{gap:40px}
+[class~="gap-[6px]"]{gap:6px}
+[class~="gap-[8.874px]"]{gap:8.874px}
+[class~="gap-[8px]"]{gap:8px}
+[class~="gap-[9.576px]"]{gap:9.576px}
+[class~="gap-[9.86px]"]{gap:9.86px}
+[class~="gap-[9px]"]{gap:9px}
+[class~="h-[1.5px]"]{height:1.5px}
+[class~="h-[10.944px]"]{height:10.944px}
+[class~="h-[112.118px]"]{height:112.118px}
+[class~="h-[126.598px]"]{height:126.598px}
+[class~="h-[15.859px]"]{height:15.859px}
+[class~="h-[15px]"]{height:15px}
+[class~="h-[192px]"]{height:192px}
+[class~="h-[199.333px]"]{height:199.333px}
+[class~="h-[200.838px]"]{height:200.838px}
+[class~="h-[202px]"]{height:202px}
+[class~="h-[21.863px]"]{height:21.863px}
+[class~="h-[22.77px]"]{height:22.77px}
+[class~="h-[224.93%]"]{height:224.93%}
+[class~="h-[229.5px]"]{height:229.5px}
+[class~="h-[237.16%]"]{height:237.16%}
+[class~="h-[240.11px]"]{height:240.11px}
+[class~="h-[246.612px]"]{height:246.612px}
+[class~="h-[24px]"]{height:24px}
+[class~="h-[265.864px]"]{height:265.864px}
+[class~="h-[285.667px]"]{height:285.667px}
+[class~="h-[3.82px]"]{height:3.82px}
+[class~="h-[301.906px]"]{height:301.906px}
+[class~="h-[304px]"]{height:304px}
+[class~="h-[311.739px]"]{height:311.739px}
+[class~="h-[332.042px]"]{height:332.042px}
+[class~="h-[334.548px]"]{height:334.548px}
+[class~="h-[336px]"]{height:336px}
+[class~="h-[341.995px]"]{height:341.995px}
+[class~="h-[361.833px]"]{height:361.833px}
+[class~="h-[373px]"]{height:373px}
+[class~="h-[38px]"]{height:38px}
+[class~="h-[40px]"]{height:40px}
+[class~="h-[410.173px]"]{height:410.173px}
+[class~="h-[424.237px]"]{height:424.237px}
+[class~="h-[43px]"]{height:43px}
+[class~="h-[471.449px]"]{height:471.449px}
+[class~="h-[49.906px]"]{height:49.906px}
+[class~="h-[49.973px]"]{height:49.973px}
+[class~="h-[494.868px]"]{height:494.868px}
+[class~="h-[4px]"]{height:4px}
+[class~="h-[50.814px]"]{height:50.814px}
+[class~="h-[508.366px]"]{height:508.366px}
+[class~="h-[508.5px]"]{height:508.5px}
+[class~="h-[52.169px]"]{height:52.169px}
+[class~="h-[555px]"]{height:555px}
+[class~="h-[6.063px]"]{height:6.063px}
+[class~="h-[606px]"]{height:606px}
+[class~="h-[61.57px]"]{height:61.57px}
+[class~="h-[96px]"]{height:96px}
+[class~="h-full"]{height:100%}
+[class~="h-px"]{height:1px}
+[class~="inset-0"]{inset:0}
+[class~="inset-[-18.97%_-0.96%_-17.54%_-0.9%]"]{inset:-18.97% -0.96% -17.54% -0.9%}
+[class~="items-center"]{align-items:center}
+[class~="items-start"]{align-items:flex-start}
+[class~="justify-between"]{justify-content:space-between}
+[class~="justify-center"]{justify-content:center}
+[class~="leading-[0]"]{line-height:0}
+[class~="leading-[1.45]"]{line-height:1.45}
+[class~="leading-[10.944px]"]{line-height:10.944px}
+[class~="leading-[15.859px]"]{line-height:15.859px}
+[class~="leading-[16.085px]"]{line-height:16.085px}
+[class~="leading-[16px]"]{line-height:16px}
+[class~="leading-[17px]"]{line-height:17px}
+[class~="leading-[18px]"]{line-height:18px}
+[class~="leading-[19px]"]{line-height:19px}
+[class~="leading-[20px]"]{line-height:20px}
+[class~="leading-[21px]"]{line-height:21px}
+[class~="leading-[22px]"]{line-height:22px}
+[class~="leading-[23px]"]{line-height:23px}
+[class~="leading-[24px]"]{line-height:24px}
+[class~="leading-[26px]"]{line-height:26px}
+[class~="leading-[27px]"]{line-height:27px}
+[class~="leading-[28px]"]{line-height:28px}
+[class~="leading-[29px]"]{line-height:29px}
+[class~="leading-[30px]"]{line-height:30px}
+[class~="leading-[31px]"]{line-height:31px}
+[class~="leading-[normal]"]{line-height:normal}
+[class~="left-0"]{left:0}
+[class~="left-[-1.41%]"]{left:-1.41%}
+[class~="left-[116.52px]"]{left:116.52px}
+[class~="left-[11px]"]{left:11px}
+[class~="left-[127.44px]"]{left:127.44px}
+[class~="left-[12px]"]{left:12px}
+[class~="left-[1452.52px]"]{left:1452.52px}
+[class~="left-[1455.97px]"]{left:1455.97px}
+[class~="left-[146.5px]"]{left:146.5px}
+[class~="left-[167px]"]{left:167px}
+[class~="left-[1694.64px]"]{left:1694.64px}
+[class~="left-[177px]"]{left:177px}
+[class~="left-[178px]"]{left:178px}
+[class~="left-[17px]"]{left:17px}
+[class~="left-[181px]"]{left:181px}
+[class~="left-[200.91px]"]{left:200.91px}
+[class~="left-[202px]"]{left:202px}
+[class~="left-[208.44px]"]{left:208.44px}
+[class~="left-[23.19px]"]{left:23.19px}
+[class~="left-[243px]"]{left:243px}
+[class~="left-[251.5px]"]{left:251.5px}
+[class~="left-[27.98px]"]{left:27.98px}
+[class~="left-[272px]"]{left:272px}
+[class~="left-[348px]"]{left:348px}
+[class~="left-[355.37px]"]{left:355.37px}
+[class~="left-[356.5px]"]{left:356.5px}
+[class~="left-[36px]"]{left:36px}
+[class~="left-[377px]"]{left:377px}
+[class~="left-[396.18px]"]{left:396.18px}
+[class~="left-[407.45px]"]{left:407.45px}
+[class~="left-[425.06px]"]{left:425.06px}
+[class~="left-[427.27px]"]{left:427.27px}
+[class~="left-[427.76px]"]{left:427.76px}
+[class~="left-[42px]"]{left:42px}
+[class~="left-[44.46px]"]{left:44.46px}
+[class~="left-[449.24px]"]{left:449.24px}
+[class~="left-[453px]"]{left:453px}
+[class~="left-[461.5px]"]{left:461.5px}
+[class~="left-[478.55px]"]{left:478.55px}
+[class~="left-[482px]"]{left:482px}
+[class~="left-[537.68px]"]{left:537.68px}
+[class~="left-[558px]"]{left:558px}
+[class~="left-[57.38px]"]{left:57.38px}
+[class~="left-[581px]"]{left:581px}
+[class~="left-[586.47px]"]{left:586.47px}
+[class~="left-[62px]"]{left:62px}
+[class~="left-[667.88px]"]{left:667.88px}
+[class~="left-[67.42px]"]{left:67.42px}
+[class~="left-[76.09px]"]{left:76.09px}
+[class~="left-[79.96px]"]{left:79.96px}
+[class~="left-[91.3px]"]{left:91.3px}
+[class~="list-decimal"]{list-style-type:decimal}
+[class~="max-w-[1000px]"]{max-width:1000px}
+[class~="max-w-none"]{max-width:none}
+[class~="mb-0"]{margin-bottom:0}
+[class~="min-h-px"]{min-height:1px}
+[class~="min-h-screen"]{min-height:100vh}
+[class~="min-w-full"]{min-width:100%}
+[class~="min-w-px"]{min-width:1px}
+[class~="ml-[280px]"]{margin-left:280px}
+[class~="ms-[36px]"]{margin-inline-start:36px}
+[class~="not-italic"]{font-style:normal}
+[class~="object-contain"]{object-fit:contain}
+[class~="object-cover"]{object-fit:cover}
+[class~="overflow-clip"]{overflow:clip}
+[class~="overflow-hidden"]{overflow:hidden}
+[class~="overflow-x-auto"]{overflow-x:auto}
+[class~="overflow-y-auto"]{overflow-y:auto}
+[class~="overflow-y-clip"]{overflow-y:clip}
+[class~="p-[20px]"]{padding:20px}
+[class~="p-[24px]"]{padding:24px}
+[class~="p-[8px]"]{padding:8px}
+[class~="pb-[100px]"]{padding-bottom:100px}
+[class~="pb-[48px]"]{padding-bottom:48px}
+[class~="pl-[16px]"]{padding-left:16px}
+[class~="pointer-events-none"]{pointer-events:none}
+[class~="pr-[42px]"]{padding-right:42px}
+[class~="pr-[8px]"]{padding-right:8px}
+[class~="pt-[17px]"]{padding-top:17px}
+[class~="pt-[26px]"]{padding-top:26px}
+[class~="pt-[44px]"]{padding-top:44px}
+[class~="pt-[60px]"]{padding-top:60px}
+[class~="px-[12px]"]{padding-inline:12px}
+[class~="px-[14px]"]{padding-inline:14px}
+[class~="px-[16px]"]{padding-inline:16px}
+[class~="px-[17px]"]{padding-inline:17px}
+[class~="px-[28px]"]{padding-inline:28px}
+[class~="px-[46px]"]{padding-inline:46px}
+[class~="px-[80px]"]{padding-inline:80px}
+[class~="px-[8px]"]{padding-inline:8px}
+[class~="py-[14px]"]{padding-block:14px}
+[class~="py-[38px]"]{padding-block:38px}
+[class~="py-[44px]"]{padding-block:44px}
+[class~="py-[48px]"]{padding-block:48px}
+[class~="py-[50px]"]{padding-block:50px}
+[class~="py-[8px]"]{padding-block:8px}
+[class~="py-[9px]"]{padding-block:9px}
+[class~="relative"]{position:relative}
+[class~="right-[21.13px]"]{right:21.13px}
+[class~="rotate-180"]{rotate:180deg}
+[class~="rotate-[-141.85deg]"]{rotate:-141.85deg}
+[class~="rotate-[139.4deg]"]{rotate:139.4deg}
+[class~="rotate-[4.23deg]"]{rotate:4.23deg}
+[class~="rounded-[12px]"]{border-radius:12px}
+[class~="rounded-[18px]"]{border-radius:18px}
+[class~="rounded-[3px]"]{border-radius:3px}
+[class~="rounded-[4px]"]{border-radius:4px}
+[class~="rounded-[6px]"]{border-radius:6px}
+[class~="rounded-[999px]"]{border-radius:999px}
+[class~="scroll-mt-8"]{scroll-margin-top:32px}
+[class~="shadow-[0px_0px_33.6px_0px_#0000001c]"]{box-shadow:0px 0px 33.6px 0px #0000001c}
+[class~="shrink-0"]{flex-shrink:0}
+[class~="size-[117.143px]"]{height:117.143px;width:117.143px}
+[class~="size-[24px]"]{height:24px;width:24px}
+[class~="size-full"]{width:100%;height:100%}
+[class~="text-[#1a4db2]"]{color:#1a4db2}
+[class~="text-[#2060df]"]{color:#2060df}
+[class~="text-[#242929]"]{color:#242929}
+[class~="text-[#2d3131]"]{color:#2d3131}
+[class~="text-[#363d40]"]{color:#363d40}
+[class~="text-[#383d3d]"]{color:#383d3d}
+[class~="text-[#4f5757]"]{color:#4f5757}
+[class~="text-[#656560]"]{color:#656560}
+[class~="text-[0px]"]{font-size:0px}
+[class~="text-[10px]"]{font-size:10px}
+[class~="text-[11.593px]"]{font-size:11.593px}
+[class~="text-[11px]"]{font-size:11px}
+[class~="text-[12.817px]"]{font-size:12.817px}
+[class~="text-[12px]"]{font-size:12px}
+[class~="text-[13px]"]{font-size:13px}
+[class~="text-[14px]"]{font-size:14px}
+[class~="text-[15px]"]{font-size:15px}
+[class~="text-[16px]"]{font-size:16px}
+[class~="text-[18px]"]{font-size:18px}
+[class~="text-[24px]"]{font-size:24px}
+[class~="text-[32px]"]{font-size:32px}
+[class~="text-[40px]"]{font-size:40px}
+[class~="text-[red]"]{color:red}
+[class~="text-black"]{color:black}
+[class~="text-center"]{text-align:center}
+[class~="text-white"]{color:white}
+[class~="top-0"]{top:0}
+[class~="top-[-123.36%]"]{top:-123.36%}
+[class~="top-[-57.9px]"]{top:-57.9px}
+[class~="top-[11.59px]"]{top:11.59px}
+[class~="top-[116.42px]"]{top:116.42px}
+[class~="top-[135px]"]{top:135px}
+[class~="top-[139px]"]{top:139px}
+[class~="top-[14.99px]"]{top:14.99px}
+[class~="top-[142.36px]"]{top:142.36px}
+[class~="top-[142.44px]"]{top:142.44px}
+[class~="top-[146px]"]{top:146px}
+[class~="top-[169.74px]"]{top:169.74px}
+[class~="top-[17.15px]"]{top:17.15px}
+[class~="top-[185.64px]"]{top:185.64px}
+[class~="top-[189.34px]"]{top:189.34px}
+[class~="top-[190.19px]"]{top:190.19px}
+[class~="top-[190px]"]{top:190px}
+[class~="top-[194px]"]{top:194px}
+[class~="top-[20.38px]"]{top:20.38px}
+[class~="top-[201px]"]{top:201px}
+[class~="top-[204.68px]"]{top:204.68px}
+[class~="top-[227.87px]"]{top:227.87px}
+[class~="top-[23.16px]"]{top:23.16px}
+[class~="top-[245px]"]{top:245px}
+[class~="top-[249px]"]{top:249px}
+[class~="top-[256px]"]{top:256px}
+[class~="top-[27px]"]{top:27px}
+[class~="top-[297.1px]"]{top:297.1px}
+[class~="top-[2px]"]{top:2px}
+[class~="top-[300px]"]{top:300px}
+[class~="top-[30px]"]{top:30px}
+[class~="top-[31.22px]"]{top:31.22px}
+[class~="top-[311px]"]{top:311px}
+[class~="top-[354.95px]"]{top:354.95px}
+[class~="top-[37px]"]{top:37px}
+[class~="top-[401.62px]"]{top:401.62px}
+[class~="top-[431.47px]"]{top:431.47px}
+[class~="top-[43px]"]{top:43px}
+[class~="top-[441.02px]"]{top:441.02px}
+[class~="top-[47.96px]"]{top:47.96px}
+[class~="top-[4px]"]{top:4px}
+[class~="top-[59.14px]"]{top:59.14px}
+[class~="top-[62.38px]"]{top:62.38px}
+[class~="top-[64.39px]"]{top:64.39px}
+[class~="top-[72.32px]"]{top:72.32px}
+[class~="top-[80px]"]{top:80px}
+[class~="top-[82px]"]{top:82px}
+[class~="top-[84px]"]{top:84px}
+[class~="top-[86.93px]"]{top:86.93px}
+[class~="top-[90px]"]{top:90px}
+[class~="top-[91px]"]{top:91px}
+[class~="top-[99px]"]{top:99px}
+[class~="tracking-[0.7524px]"]{letter-spacing:0.7524px}
+[class~="tracking-[1.0903px]"]{letter-spacing:1.0903px}
+[class~="tracking-[1.1058px]"]{letter-spacing:1.1058px}
+[class~="tracking-[1.1px]"]{letter-spacing:1.1px}
+[class~="tracking-[1px]"]{letter-spacing:1px}
+[class~="transition-[width]"]{transition-property:width}
+[class~="transition-colors"]{transition:color .15s,background-color .15s}
+[class~="w-[101.41%]"]{width:101.41%}
+[class~="w-[108px]"]{width:108px}
+[class~="w-[117.143px]"]{width:117.143px}
+[class~="w-[147.554px]"]{width:147.554px}
+[class~="w-[151.799px]"]{width:151.799px}
+[class~="w-[156px]"]{width:156px}
+[class~="w-[160px]"]{width:160px}
+[class~="w-[161px]"]{width:161px}
+[class~="w-[169px]"]{width:169px}
+[class~="w-[185.888px]"]{width:185.888px}
+[class~="w-[188px]"]{width:188px}
+[class~="w-[190px]"]{width:190px}
+[class~="w-[1932px]"]{width:1932px}
+[class~="w-[198px]"]{width:198px}
+[class~="w-[1994px]"]{width:1994px}
+[class~="w-[2004px]"]{width:2004px}
+[class~="w-[212px]"]{width:212px}
+[class~="w-[219.118px]"]{width:219.118px}
+[class~="w-[223px]"]{width:223px}
+[class~="w-[240px]"]{width:240px}
+[class~="w-[24px]"]{width:24px}
+[class~="w-[25.668px]"]{width:25.668px}
+[class~="w-[26.371px]"]{width:26.371px}
+[class~="w-[260px]"]{width:260px}
+[class~="w-[270.781px]"]{width:270.781px}
+[class~="w-[27px]"]{width:27px}
+[class~="w-[280px]"]{width:280px}
+[class~="w-[28px]"]{width:28px}
+[class~="w-[291.355px]"]{width:291.355px}
+[class~="w-[298.251px]"]{width:298.251px}
+[class~="w-[299.837px]"]{width:299.837px}
+[class~="w-[30.532px]"]{width:30.532px}
+[class~="w-[30.731px]"]{width:30.731px}
+[class~="w-[329.578px]"]{width:329.578px}
+[class~="w-[368px]"]{width:368px}
+[class~="w-[384.046px]"]{width:384.046px}
+[class~="w-[400px]"]{width:400px}
+[class~="w-[404px]"]{width:404px}
+[class~="w-[408px]"]{width:408px}
+[class~="w-[457px]"]{width:457px}
+[class~="w-[480px]"]{width:480px}
+[class~="w-[506px]"]{width:506px}
+[class~="w-[523.549px]"]{width:523.549px}
+[class~="w-[523.55px]"]{width:523.55px}
+[class~="w-[53.983px]"]{width:53.983px}
+[class~="w-[542px]"]{width:542px}
+[class~="w-[547px]"]{width:547px}
+[class~="w-[579.343px]"]{width:579.343px}
+[class~="w-[57px]"]{width:57px}
+[class~="w-[590px]"]{width:590px}
+[class~="w-[600px]"]{width:600px}
+[class~="w-[613.169px]"]{width:613.169px}
+[class~="w-[613px]"]{width:613px}
+[class~="w-[640px]"]{width:640px}
+[class~="w-[66.7px]"]{width:66.7px}
+[class~="w-[69.558px]"]{width:69.558px}
+[class~="w-[720px]"]{width:720px}
+[class~="w-[746.93px]"]{width:746.93px}
+[class~="w-[752px]"]{width:752px}
+[class~="w-[758.691px]"]{width:758.691px}
+[class~="w-[792.674px]"]{width:792.674px}
+[class~="w-[792px]"]{width:792px}
+[class~="w-[820px]"]{width:820px}
+[class~="w-[840px]"]{width:840px}
+[class~="w-[88px]"]{width:88px}
+[class~="w-[calc(100%-280px)]"]{width:calc(100% - 280px)}
+[class~="w-[min-content]"]{width:min-content}
+[class~="w-full"]{width:100%}
+[class~="whitespace-nowrap"]{white-space:nowrap}
+[class~="whitespace-pre-wrap"]{white-space:pre-wrap}
+[class~="z-40"]{z-index:40}
+[class~="z-50"]{z-index:50}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: 'Hedvig Letters Serif', serif;
+    background: white;
+    color: #383d3d;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.case-study-content > *,
+.case-study-content [class*='w-[840px]'],
+.case-study-content [class*='w-[820px]'] {
+  max-width: 100%;
+}
+
+@media (max-width: 900px) {
+  .case-study-sidebar {
+    bottom: auto;
+    height: 116px;
+    width: 100%;
+    padding: 14px 20px 12px;
+    border-right: 0;
+    border-bottom: 1px solid #dededb;
+  }
+
+  .case-study-sidebar > div:first-child {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .case-study-sidebar > div:first-child > div:first-child,
+  .case-study-sidebar > div:last-child {
+    display: none;
+  }
+
+  .case-study-sidebar .case-study-nav-list {
+    width: 100%;
+    flex-direction: row;
+    gap: 4px;
+    overflow-x: auto;
+  }
+
+  .case-study-sidebar .case-study-nav-item {
+    width: auto;
+    flex: 0 0 auto;
+    min-width: 0;
+    gap: 8px;
+    white-space: nowrap;
+  }
+
+  .case-study-sidebar .case-study-nav-item > span {
+    width: auto;
+  }
+
+  .case-study-sidebar .case-study-nav-item > span:first-child {
+    width: 20px;
+  }
+
+  .case-study-content {
+    margin-left: 0;
+    width: 100%;
+    max-width: none;
+    padding: 156px 24px 72px;
+  }
+}
+
+/* Hide horizontal scrollbars while keeping scrolling available */
+.overflow-x-auto,
+.case-study-sidebar .case-study-nav-list {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.overflow-x-auto::-webkit-scrollbar,
+.case-study-sidebar .case-study-nav-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* Fixed-size figures are scaled proportionally via zoom (see App.tsx) */
+.case-study-content [data-fig] {
+  max-width: none;
+}
+
+@media (max-width: 640px) {
+  .case-study-content {
+    padding: 148px 16px 56px;
+  }
+
+  .case-study-content :not([data-fig] *)[class*='text-[40px]'] {
+    font-size: 28px;
+  }
+
+  .case-study-content :not([data-fig] *)[class*='text-[32px]'] {
+    font-size: 24px;
+  }
+
+  .case-study-content :not([data-fig] *)[class*='text-[24px]'] {
+    font-size: 20px;
+  }
+}
+
+/* Hide every horizontal scrollbar; scrolling still works */
+*::-webkit-scrollbar:horizontal {
+  display: none;
+  height: 0;
+}
+
+.overflow-x-auto,
+.overflow-x-scroll,
+.overflow-auto {
+  scrollbar-width: none;
+}
+h1{font-weight:400}
+.back-link{font:500 14px/22px -apple-system,BlinkMacSystemFont,Arial,sans-serif;color:#383d3d}
+.back-link:hover,.case-study-nav-item:hover,.case-study-nav-item[aria-current],.case-study-nav-item[aria-current] span{color:#2060df}
+.case-study-nav-item:not([aria-current]){background:transparent;color:#383d3d}
+.case-study-nav-item:not([aria-current]) span:first-child{color:#656560}
+.case-study-nav-item[aria-current]{background:#e8f2fa}
+.case-study-nav-item:hover{background:#f5f5f2}
+.case-study-content :where(:not([data-fig],[data-fig] *,.absolute,.overflow-x-auto *)){max-width:100%}
+.case-study-content [data-fig] *{max-width:none}
+.case-study-content [data-fig] img,.case-study-content [data-fig] video{max-width:unset}
+.case-study-content .overflow-x-auto{max-width:100%}
+.case-study-content .overflow-x-auto>*{max-width:none}
+@media(max-width:1279px){
+.case-study-content .flex:not(.flex-col,.overflow-x-auto,[data-fig],[data-fig] *,.overflow-x-auto *){flex-wrap:wrap}
+.case-study-content :is(p,li,h1,a):not([data-fig] *){max-width:100%;overflow-wrap:anywhere}
+}
+@media(max-width:900px){
+.case-study-sidebar{height:100px}
+.case-study-content{padding-top:136px}
+.case-study-content [id]{scroll-margin-top:125px}
+.case-study-sidebar .case-study-nav-list{padding-bottom:4px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:700px){.case-study-content [data-name="Project overview row"],.case-study-content [data-name="Contributions and skills row"]{flex-direction:column;gap:20px}.case-study-content [data-name="Project details"] [class~="flex-[1_0_0]"]{flex:none;width:100%}}
