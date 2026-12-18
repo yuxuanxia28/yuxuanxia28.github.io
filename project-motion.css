@@ -41,14 +41,14 @@
   }
 }
 
-/* Carter pilot: the profile and header stay on the homepage grid. */
-.carter-split .reader-bar {
+/* Match the translucent Work bar on every case study. */
+.editorial-home .reader-bar {
   background:rgba(255,255,255,.68);
   -webkit-backdrop-filter:blur(20px) saturate(145%);
   backdrop-filter:blur(20px) saturate(145%);
 }
 @media(min-width:801px) {
-  .carter-split .reader-bar button:not(:hover){background:transparent}
+  .editorial-home .reader-bar button:not(:hover){background:transparent}
   /* Keep the profile on one set of metrics across the list and detail pages. */
   .editorial-home .identity .intro-skills{
     gap:clamp(8px,calc(4.25vw - 35px),18px);margin:0 0 24px;

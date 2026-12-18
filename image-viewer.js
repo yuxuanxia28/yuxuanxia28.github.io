@@ -271,7 +271,7 @@
     e.preventDefault();open(poster,[source(poster.querySelector('img'))]);
   });
   document.querySelectorAll('.amazon-section').forEach(section=>section.shadowRoot?.querySelectorAll('img').forEach(register));
-  document.querySelectorAll('.project .project-cover').forEach(cover=>{
+  document.querySelectorAll('body:not(.home-grid) .project .project-cover').forEach(cover=>{
     const img=cover.querySelector('img');
     if(!img||cover.querySelector('video'))return;
     const card=cover.closest('.project');
